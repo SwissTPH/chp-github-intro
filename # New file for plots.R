@@ -15,3 +15,9 @@ ggviolin(df, x = "dose", y = "len")
 
 # Change the plot orientation: horizontal
 ggviolin(df, "dose", "len", orientation = "horiz")
+
+# Make a nice boxplot
+ggviolin(df,
+  x = "dose", y = "len",
+  add = "boxplot"
+)
